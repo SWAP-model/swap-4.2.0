@@ -1,0 +1,5 @@
+builddir*/
+lib/
+*.mod
+*.o
+*.a
